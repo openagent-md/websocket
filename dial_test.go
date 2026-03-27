@@ -15,10 +15,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/coder/websocket"
-	"github.com/coder/websocket/internal/test/assert"
-	"github.com/coder/websocket/internal/util"
-	"github.com/coder/websocket/internal/xsync"
+	"github.com/openagent-md/websocket"
+	"github.com/openagent-md/websocket/internal/test/assert"
+	"github.com/openagent-md/websocket/internal/util"
+	"github.com/openagent-md/websocket/internal/xsync"
 )
 
 func TestBadDials(t *testing.T) {

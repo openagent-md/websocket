@@ -1,15 +1,15 @@
 // Package wsjson provides helpers for reading and writing JSON messages.
-package wsjson // import "github.com/coder/websocket/wsjson"
+package wsjson // import "github.com/openagent-md/websocket/wsjson"
 
 import (
 	"context"
 	"encoding/json"
 	"fmt"
 
-	"github.com/coder/websocket"
-	"github.com/coder/websocket/internal/bpool"
-	"github.com/coder/websocket/internal/errd"
-	"github.com/coder/websocket/internal/util"
+	"github.com/openagent-md/websocket"
+	"github.com/openagent-md/websocket/internal/bpool"
+	"github.com/openagent-md/websocket/internal/errd"
+	"github.com/openagent-md/websocket/internal/util"
 )
 
 // Read reads a JSON message from c into v.

@@ -9,7 +9,7 @@ import (
 	"io"
 	"math"
 
-	"github.com/coder/websocket/internal/errd"
+	"github.com/openagent-md/websocket/internal/errd"
 )
 
 // opcode represents a WebSocket opcode.

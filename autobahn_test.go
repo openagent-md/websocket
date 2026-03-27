@@ -16,11 +16,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/coder/websocket"
-	"github.com/coder/websocket/internal/errd"
-	"github.com/coder/websocket/internal/test/assert"
-	"github.com/coder/websocket/internal/test/wstest"
-	"github.com/coder/websocket/internal/util"
+	"github.com/openagent-md/websocket"
+	"github.com/openagent-md/websocket/internal/errd"
+	"github.com/openagent-md/websocket/internal/test/assert"
+	"github.com/openagent-md/websocket/internal/test/wstest"
+	"github.com/openagent-md/websocket/internal/util"
 )
 
 var excludedAutobahnCases = []string{

@@ -14,9 +14,9 @@ import (
 	"net"
 	"time"
 
-	"github.com/coder/websocket/internal/bpool"
-	"github.com/coder/websocket/internal/errd"
-	"github.com/coder/websocket/internal/util"
+	"github.com/openagent-md/websocket/internal/bpool"
+	"github.com/openagent-md/websocket/internal/errd"
+	"github.com/openagent-md/websocket/internal/util"
 )
 
 // Writer returns a writer bounded by the context that will write
